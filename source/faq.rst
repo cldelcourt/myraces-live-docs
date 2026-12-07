@@ -31,9 +31,7 @@ Our kits can be mounted on 1.5'' to 2'' roll bars. For open cockpits, we recomme
 Can I use your kit in off road racing cars?
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-**In Short:** It's up to you...
-
-We have not tested the camera much in offroad situations, so we don't know at this point how well it handles the rough terrain and elements in offroad racing.
+We recommend to use the MineA5 with our new hardened camera case (see "accessories" category in the myraces.live store) for open cockpits cars and off road racing vehicles.
 
 Can I mount the camera upside down and flip the image?
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
