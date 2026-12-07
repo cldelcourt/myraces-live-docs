@@ -1,0 +1,50 @@
+.. MyRaces.Live documentation master file, created by
+   sphinx-quickstart on Thu Apr  9 10:06:34 2026.
+   You can adapt this file completely to your liking, but it should at least
+   contain the root `toctree` directive.
+.. Add your content using ``reStructuredText`` syntax. See the
+   reStructuredText <https://www.sphinx-doc.org/en/master/usage/restructuredtext/index.html>`_
+   documentation for details.
+
+MyRaces.Live Documentation
+==========================
+
+.. toctree::
+   :maxdepth: 2
+   :caption: Getting Started:
+
+   tos
+   getting_started
+   public_streaming
+
+.. toctree::
+   :maxdepth: 2
+   :caption: Advanced Features:
+
+   multistreaming
+   overlay_designer
+   picture_in_picture
+   low_latency
+   radio_streaming
+   subscriptions
+   user_profile
+
+.. toctree::
+   :maxdepth: 2
+   :caption: MineA5 Guide:
+
+   minea5_kit
+   minea5_touchscreen
+   minea5_mlive_app
+   minea5_mlive_portal
+   minea5_hw_sw_guide
+   minea5_troubleshooting
+
+.. toctree::
+   :maxdepth: 2
+   :caption: More Help:
+
+   recommended_streaming_settings
+   faq
+   checklist
+

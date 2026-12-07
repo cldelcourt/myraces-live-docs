@@ -1,0 +1,22 @@
+name: Suggest new content
+description: A missing topic, a new page, or a tip worth sharing
+labels: [enhancement]
+body:
+  - type: textarea
+    id: topic
+    attributes:
+      label: What should be documented?
+      description: What were you trying to do, and what would have helped?
+    validations:
+      required: true
+  - type: dropdown
+    id: help
+    attributes:
+      label: Can you write it?
+      options:
+        - "Yes, I'll open a pull request"
+        - "I can help with details or screenshots"
+        - "No, just suggesting"
+  - type: markdown
+    attributes:
+      value: "⚠️ This issue is public. Don't include stream keys, camera IDs, account details or emails."

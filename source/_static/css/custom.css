@@ -1,0 +1,111 @@
+/* ADD CUSTOM CSS HERE */
+
+/* Do not create dynamic table */
+.wy-table-responsive table td { white-space: normal !important; }
+
+.wy-side-nav-search, .wy-nav-top {
+    background: #313a46;
+}
+.wy-nav-content {
+    background: #ffffff;
+}
+.wy-nav-side {
+    background: #313a46;
+}
+
+.wy-side-nav-search>a img.logo {
+    max-width: 60%;
+}
+
+/* Add spacing around images in the documentation */
+.spaced-image {
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+/* Download / Print PDF button */
+.btn-download-pdf {
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 15px 0 25px 0;
+    background-color: #2980b9;
+    color: #ffffff !important;
+    border: none;
+    border-radius: 4px;
+    font-size: 15px;
+    cursor: pointer;
+    text-decoration: none;
+}
+.btn-download-pdf:hover {
+    background-color: #1a6da0;
+}
+.btn-download-pdf i {
+    margin-right: 6px;
+}
+
+/* Reduce font size for sub-bullets (nested lists) */
+@media print {
+    .rst-content ul ul,
+    .rst-content ol ul,
+    .rst-content ul ol,
+    .rst-content ol ol {
+        font-size: 90% !important;
+    }
+    /* Fix for Sphinx checklist: second-level bullets with checkboxes */
+    .rst-content > ul > li > ul > li,
+    .rst-content ul.simple > li > ul.simple > li,
+    .rst-content ul ul li,
+    .rst-content ul ul li p {
+        font-size: 100% !important;
+    }
+}
+
+/* Print-specific styles: hide everything except the main content */
+@media print {
+    .wy-nav-side,
+    .wy-nav-top,
+    .wy-breadcrumbs,
+    .rst-versions,
+    .btn-download-pdf,
+    footer,
+    .rst-footer-buttons,
+    .wy-nav-content-wrap .wy-nav-content .rst-content .admonition-title,
+    [role="navigation"] {
+        display: none !important;
+    }
+    .wy-nav-content-wrap {
+        margin-left: 0 !important;
+    }
+    .wy-nav-content {
+        max-width: 100% !important;
+        padding: 0 !important;
+    }
+    body {
+        font-size: 12pt;
+    }
+}
+
+/* Fit Checklist for Print */
+@media print {
+    body {
+        font-size: 10pt !important;
+    }
+    .wy-nav-content {
+        padding: 0 !important;
+    }
+    .rst-content {
+        column-count: 2;
+        column-gap: 40px;
+    }
+    h1, h2, h3, h4 {
+        margin-top: 0.5em !important;
+        margin-bottom: 0.2em !important;
+    }
+    ul, ol {
+        margin-top: 0.2em !important;
+        margin-bottom: 0.2em !important;
+    }
+    .btn-download-pdf {
+        display: none !important;
+    }
+}

@@ -1,0 +1,35 @@
+name: Build docs
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      # -W turns warnings (broken links, missing images, bad RST) into errors
+      - name: Build HTML
+        run: sphinx-build -W --keep-going -b html source build/html
+
+      # Reviewers can download the built site from the run's "Artifacts" section
+      - name: Upload built site
+        uses: actions/upload-artifact@v4
+        with:
+          name: docs-html
+          path: build/html
+          retention-days: 7

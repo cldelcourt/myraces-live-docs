@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Help with my account, stream or camera
+    url: mailto:info@myraces.live
+    about: For support with your own account, billing or equipment, email us. Please don't post account details in public issues.

@@ -1,0 +1,22 @@
+name: Docs error or out of date
+description: Something in the docs is wrong, unclear, or no longer matches the app
+labels: [bug]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: Link to the page on docs.myraces.live
+      placeholder: https://docs.myraces.live/getting_started.html
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's wrong?
+      description: Quote the text or describe the screenshot, and tell us what actually happens in the app.
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: "⚠️ This issue is public. Don't include stream keys, camera IDs, account details or emails."

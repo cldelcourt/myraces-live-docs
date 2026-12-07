@@ -1,0 +1,10 @@
+# Every pull request needs a review from a code owner (enable
+# "Require review from Code Owners" in the master branch rule).
+*                    @cldelcourt
+
+# Legal text, build config and CI: keep listed separately so they stay
+# owner-only even if more reviewers are added to the rule above.
+/source/tos.rst      @cldelcourt
+/source/conf.py      @cldelcourt
+/requirements.txt    @cldelcourt
+/.github/            @cldelcourt

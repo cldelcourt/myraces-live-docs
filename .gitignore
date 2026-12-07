@@ -1,0 +1,17 @@
+# Sphinx build output (the container builds from source)
+/build/
+
+# Windows "downloaded from internet" markers
+*Zone.Identifier
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
