@@ -55,6 +55,8 @@ And this table explains the different overlay item types you can choose from:
 +-------------------+-----------------------------------------------------------------------------------------------------------------------+
 | Local Time        | Display the local time, race time and time to go.                                                                     |
 +-------------------+-----------------------------------------------------------------------------------------------------------------------+
+| Telemetry Box     | (Beta) Display live in-car data: speed, gear and RPM, temperatures, pedals. See :ref:`telemetry_overview`.            |
++-------------------+-----------------------------------------------------------------------------------------------------------------------+
 
 To add a new overlay item at a given position:
 

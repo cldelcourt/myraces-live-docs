@@ -86,8 +86,8 @@ Devices removed from Podium
 
 If a device is no longer on your Podium account, it is kept in your list with a
 **Stale** badge and the message "No longer on your Podium account". A stale
-device cannot be used on stream events, and a live stream event using it stops
-receiving its data. You can remove it with **Unbind**. A device used in a live
+device no longer receives data, including on stream events that use it. You
+can remove it with **Unbind**. A device used in a live
 or upcoming stream event cannot be unbound until you remove it from those
 events.
 
@@ -99,6 +99,33 @@ one per telemetry tile: **Speed**, **RPM**, **Gear**, **Throttle**, **Brake**,
 **Water Temp** and **Oil Temp**. MyRaces.Live recognizes the usual Podium
 channel names automatically. If your channels have other names, you can map
 them yourself.
+
+Channel names recognized automatically
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+If you name your channels in RaceCapture yourself, using one of these names
+(upper or lower case) means no mapping is needed:
+
+.. list-table::
+   :header-rows: 1
+   :widths: 25 75
+
+   * - Overlay tile
+     - Podium channel names
+   * - Speed
+     - ``Speed``
+   * - RPM
+     - ``RPM``
+   * - Gear
+     - ``Gear``
+   * - Throttle
+     - ``TPS``, ``Throttle``, ``ThrottlePos``
+   * - Brake
+     - ``Brake``, ``BrakePos``, ``BrakePct``, ``BrakePress``
+   * - Water Temp
+     - ``EngineTemp``, ``Coolant``, ``CoolantTemp``, ``WaterTemp``
+   * - Oil Temp
+     - ``OilTemp``, ``EngineOilTemp``
 
 Seeing your live data
 ~~~~~~~~~~~~~~~~~~~~~
@@ -148,8 +175,14 @@ Brake from a pressure sensor
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 The Brake tile shows a percentage. If your brake channel is a pressure
-reading (psi, bar, ...), enter the pressure that equals 100% brake in the
-**100% =** field.
+reading (psi, bar, kPa) instead of a percentage:
+
+* **With a default brake name** (``Brake``, ``BrakePos``, ``BrakePct``,
+  ``BrakePress``), it is converted to a percentage automatically using the
+  pressure range declared in your device's channel configuration. The **Unit**
+  column shows that range, for example "0–2000 psi".
+* **With any other name**, a **100% =** field appears. Enter the pressure that
+  equals full brake, then click **Save Mapping**.
 
 Warnings
 ~~~~~~~~
@@ -159,4 +192,44 @@ example, "Declared unit ... is not recognized; pick the right unit below"
 means MyRaces.Live couldn't read the unit your device declares. Choose the
 right one in the **Unit** dropdown and save.
 
-.. TODO: 4. Troubleshooting (Podium-specific) -- not drafted yet.
+4. Troubleshooting
+------------------
+
+**A tile shows "--" after I renamed a channel in RaceCapture.**
+    This is the most common issue. MyRaces.Live recognizes channels by their
+    default names (see `Channel names recognized automatically`_), so a
+    renamed channel is no longer matched. Open the device's **Configuration**
+    tab and, in **Overlay Channels**, pick your renamed channel for that tile,
+    then click **Save Mapping**. If the new name isn't in the list yet, run
+    the car in a Podium session and click **Refresh** first.
+
+**The Brake tile is wrong because my brake sends psi, not %.**
+    Open the **Overlay Channels** card and look at the Brake row. If it shows a
+    **100% =** field, enter the pressure that equals full brake and click
+    **Save Mapping**. If it shows a warning that no pressure range is
+    declared, set the channel's maximum in your device's channel
+    configuration, run a new session and click **Refresh**. See
+    `Brake from a pressure sensor`_.
+
+**My devices don't appear after connecting.**
+    Click **Refresh Devices**. Check that the devices are on the Podium
+    account you connected. If you see "already connected to another
+    MyRaces.Live account", see the note in section 1.
+
+**The badge shows "Needs Re-Auth", or my event says "Your Podium account needs reconnecting".**
+    Your Podium connection expired or was revoked on Podium's side. Click
+    **Reconnect** on **My Telemetry** and sign in to Podium again. Your
+    devices and channel mappings are kept.
+
+**I see "Some Podium permissions were not granted".**
+    You unticked a permission on the Podium approval screen. Click
+    **Reconnect** and approve all permissions.
+
+**My device never shows "Receiving Data".**
+    Check that the car is sending live data to Podium: in Podium, open your
+    device's live dashboard while the car runs.
+
+**The Overlay Channels card says "No Podium session data seen yet".**
+    Run the car in a Podium session, then click **Refresh** on the card.
+
+For problems with the overlay itself, see :ref:`telemetry_overlay`.

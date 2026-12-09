@@ -31,6 +31,14 @@ MyRaces.Live Documentation
 
 .. toctree::
    :maxdepth: 2
+   :caption: In-Car Telemetry Overlay (Beta):
+
+   telemetry_overview
+   telemetry_podium
+   telemetry_overlay
+
+.. toctree::
+   :maxdepth: 2
    :caption: MineA5 Guide:
 
    minea5_kit

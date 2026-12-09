@@ -43,6 +43,7 @@ Premium includes everything in Basic, plus:
 * Upload and overlay your logos
 * Generate and overlay your QR codes
 * Overlay two camera feeds into one (picture in picture) - Beta Version
+* Overlay live in-car telemetry from your car - Beta Version
 
 Pro
 ~~~
