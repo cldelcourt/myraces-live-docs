@@ -1,13 +1,12 @@
 .. _picture_in_picture:
 
 ========================================================================
-Picture-in-Picture Streaming (Beta)
+Picture-in-Picture Streaming
 ========================================================================
 
-*Last Updated: April 19*
+*Last Updated: December 23*
 
-.. Warning::
-    This feature is currently in **beta** and available to **Premium** and **Pro** subscribers.
+This feature is available to **Premium** and **Pro** subscribers.
 
 If you're running multiple cameras, you can now combine two video inputs into a single stream — perfect for capturing both front and rear views simultaneously. The secondary camera feed is displayed as a smaller picture-in-picture window in the top-right corner of your main stream.
 

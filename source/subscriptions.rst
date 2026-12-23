@@ -42,7 +42,7 @@ Premium includes everything in Basic, plus:
 * Create personalized overlays per stream event
 * Upload and overlay your logos
 * Generate and overlay your QR codes
-* Overlay two camera feeds into one (picture in picture) - Beta Version
+* Overlay two camera feeds into one (picture in picture)
 * Overlay live in-car telemetry from your car - Beta Version
 * Access to Watch Room: build displays with several live streams (e.g. in-car + main broadcast) and live timing, then share a public link so your fans can follow along
 
