@@ -24,6 +24,7 @@ MyRaces.Live Documentation
    multistreaming
    overlay_designer
    picture_in_picture
+   watch_room
    low_latency
    radio_streaming
    subscriptions

@@ -4,7 +4,7 @@
 Managing Your Subscriptions
 ========================================================================
 
-*Last Updated: April 19*
+*Last Updated: December 23*
 
 MyRaces.Live offers three subscription tiers: **Basic (Free)**, **Premium**, and **Pro**. You can view your current subscription, upgrade, downgrade, or cancel at any time from the **Subscriptions** page in the portal.
 
@@ -44,6 +44,7 @@ Premium includes everything in Basic, plus:
 * Generate and overlay your QR codes
 * Overlay two camera feeds into one (picture in picture) - Beta Version
 * Overlay live in-car telemetry from your car - Beta Version
+* Access to Watch Room: build displays with several live streams (e.g. in-car + main broadcast) and live timing, then share a public link so your fans can follow along
 
 Pro
 ~~~
@@ -58,7 +59,7 @@ Pro includes everything in Premium, plus:
 
 * Use up to 3 destinations per stream (any combination of connected YouTube channels and custom RTMP/RTMPS destinations)
 * Access to live timing data including calculated data for strategy (pits insight, stints duration, expected lap times and delta, gained positions, etc.)
-* Access low latency video streams
+* Watch Room with low latency streams and race overlay
 
 .. Note::
     All users (including Basic) can save up to 3 custom RTMP destinations under **Stream Destinations > RTMP Destinations**. The subscription tier determines how many destinations can be **used per stream event**.
