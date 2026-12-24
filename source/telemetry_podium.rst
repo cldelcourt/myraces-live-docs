@@ -1,42 +1,41 @@
 .. _telemetry_podium:
 
 ========================================================================
-Podium
+Connect Your Podium Account
 ========================================================================
 
-*Last Updated: December 24*
+*Last Updated: December 24, 2026*
+
+MyRaces.Live now supports ingesting live in-car telemetry data from your
+**Podium live sessions** and overlaying it on your video streams.
 
 .. image:: _static/images/telemetry/podium_logo.png
     :align: center
     :width: 25%
     :alt: Podium
+    :class: podium-logo
 
-MyRaces.Live supports devices that send live data to **Podium**, the AutoSport
-Labs telemetry platform (for example Podium Connect or a RaceCapture device).
+To do so, you will need:
+------------------------
 
-Prerequisites
--------------
+* A **Podium Pro** (which includes API access for 3rd party systems). This is
+  your Podium plan and is separate from your MyRaces.Live subscription.
+* A **MyRaces.Live** account with a premium or pro subscription to access the
+  overlay designer.
+* Your device already set up in Podium (and sending live data to it if you
+  want to test it end to end).
 
-* A **Podium Pro** account. This is your Podium plan and is separate from your
-  MyRaces.Live subscription. Podium Pro accounts have API access enabled by
-  default, so you do not need to request it from Podium.
-* Your device already set up in Podium and sending live data to it.
+1. Connecting your Podium account to your MyRaces.Live account
+--------------------------------------------------------------
 
-1. Connecting your Podium account
----------------------------------
-
-#. In the portal sidebar, go to **STREAMING > My Telemetry** and open the
+#. In the left side menu, go to **STREAMING > My Telemetry** and open the
    **Podium** tab.
-#. Under **Connected Accounts**, click **Connect Podium**.
-#. In **Podium Account**, enter the Podium account you are about to sign in
-   with, for example its login email. This is only a label so you can tell
-   which account is connected.
-#. Click **Continue To Podium**. You are sent to podium.live.
-#. Sign in to Podium and approve the access request. MyRaces.Live only gets
-   **read-only** access to your devices and live telemetry, and your Podium
-   password is never shared with MyRaces.Live.
-#. You are brought back to **My Telemetry**. The Podium badge now shows
-   **Connected**, along with the time of the last device sync.
+#. Under **Connected Accounts**, click **Connect Podium** and enter a name of
+   the Podium account (can be anything you want).
+#. Click **Continue To Podium** to sign in to Podium and approve the access
+   request.
+#. Once connected, you should see a list of your Podium devices appearing
+   inside the Podium tab.
 
 .. Note::
     Each MyRaces.Live account can connect one Podium account, and a Podium
@@ -49,39 +48,35 @@ Disconnecting your Podium account
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Click **Disconnect** under **Connected Accounts** and confirm. All of your
-Podium devices are removed from your device list. Upcoming stream events that
-use one of these devices lose their telemetry device, and the confirmation
-window lists them first. If you reconnect later, your devices sync again, but
-your custom channel mappings and device names are not restored.
+Podium devices will be removed from your device list. Upcoming stream events
+that use one of these devices lose their telemetry device.
 
 You cannot disconnect while a **live** stream event is using one of your
-Podium devices. Remove the telemetry device from that event first.
+Podium devices. Remove the telemetry device from that event first if you still
+want to do it.
 
 2. Device discovery
 -------------------
 
-You don't need to add your Podium devices by hand. As soon as your account is
-connected, MyRaces.Live looks up every device on your Podium account and adds
-it to the device list on the **Podium** tab. The counter above the list shows
-how many devices you have, for example "2 of 50 Podium devices (synced
-automatically)".
+As soon as your Podium account is connected, MyRaces.Live looks up every device
+on your Podium account and adds it to the device list on the **Podium** tab.
 
 Each device in the list shows:
 
 * **Its name**, taken from Podium. This is how you recognize your device.
-* **Its device ID**, starting with ``POD``. Quote it if you contact support.
+* **Its device ID**.
 * **A data status badge**: **Receiving Data**, **No Data**, or **No Data Yet**
   (never received any data).
+
+To see live data from a device, click it in the list while the car is sending
+data to Podium. The device status will show the live values within a few
+seconds.
 
 Adding a new device or renaming one in Podium
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Devices are synced when you connect your account. If you add a device to
-Podium later, or rename one, click **Refresh Devices** under **Connected
-Accounts**. The line below it shows when your devices were last synced.
-
-A device renamed in Podium is renamed here too, unless you have already given
-it your own name with **Update**.
+Click **Refresh Devices** under **Connected Accounts** to refresh the device
+list at any point in time.
 
 Devices removed from Podium
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -89,18 +84,18 @@ Devices removed from Podium
 If a device is no longer on your Podium account, it is kept in your list with a
 **Stale** badge and the message "No longer on your Podium account". A stale
 device no longer receives data, including on stream events that use it. You
-can remove it with **Unbind**. A device used in a live
-or upcoming stream event cannot be unbound until you remove it from those
-events.
+can remove it with **Unbind**.
 
 3. Checking your channels and mapping them to overlay tiles
 -----------------------------------------------------------
 
-Your device may send many channels to Podium. The overlay uses seven of them,
-one per telemetry tile: **Speed**, **RPM**, **Gear**, **Throttle**, **Brake**,
-**Water Temp** and **Oil Temp**. MyRaces.Live recognizes the usual Podium
-channel names automatically. If your channels have other names, you can map
-them yourself.
+Your telemetry device may send many channels to Podium, but the MyRaces.Live
+overlay can currently display seven of them (more to come later, requests are
+welcome): **Speed**, **RPM**, **Gear**, **Throttle**, **Brake**, **Water Temp**
+and **Oil Temp**. If you are using the default Podium channel names for these
+telemetry values, no manual channel mapping is needed (MyRaces.Live will
+automatically map them). However, if your channels have other custom names or
+units, you will have to map them yourself under the "Configuration" tab.
 
 Channel names recognized automatically
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
