@@ -29,7 +29,7 @@ How it works
 ------------
 
 #. **Connect your telemetry platform** and check that your device's channels
-   are recognized. This step depends on your platform. See its page above.
+   are recognized. See :ref:`telemetry_podium`.
 #. **Add a Telemetry Box to your custom overlay** and choose which tiles to
    show. See :ref:`telemetry_overlay`.
 #. **Assign your telemetry device to a stream event.** Once the event is live,
