@@ -11,9 +11,15 @@ MyRaces.Live Documentation
 
 .. toctree::
    :maxdepth: 2
+   :caption: What's New:
+
+   whats_new_2027
+   whats_new_2026
+
+.. toctree::
+   :maxdepth: 2
    :caption: Getting Started:
 
-   tos
    getting_started
    public_streaming
 

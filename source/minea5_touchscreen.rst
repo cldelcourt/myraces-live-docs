@@ -22,7 +22,7 @@ Configure the live streaming settings
    * Bitrate type: CBR
    * Profile: Main
    * GOP: 3
-   * Encoding Type: H.265 (make sure the camera firmware version is >= 1.0.2.6 when using H.265).
+   * Encoding Type: H.265 (make sure the camera firmware version is >= 1.0.2.6 when using H.265). Use H.264 in hot endurance races.
    
    Next, click on the "Cloud" icon in the bottom-right corner, and under the "All Channels" tab, scroll down until you see two boxes labeled "Local chn-1" and "Local chn-2". A green box means it's already configured with a streaming destination. Select either a green or grey box, then click on the "gear" icon to set or update the stream destination.
 
@@ -35,7 +35,7 @@ Configure the live streaming settings
 
 
    .. Warning::
-       Do NOT use the Aggregation Channels; these are reserved for MineMedia's network bonding feature and should only be use when doing bonding with two SIM cards.
+       Do NOT use the Aggregation Channels; these are reserved for MineMedia's network bonding feature and should only be used when doing bonding with two SIM cards.
 
    .. figure:: _static/images/minea5/bonded_channels.png
        :align: center
@@ -43,14 +43,14 @@ Configure the live streaming settings
 
        Aggregation Channels
 
-   Click on "RTMP" to stream to an RTMP destination (ex: when streaming to YouTube or MyRacesLive).
+   Click on "RTMP" to stream to an RTMP destination (ex: when streaming to YouTube or MyRaces.Live).
 
 .. _rtmp_url:
 
 Configure the RTMP stream destination. 
 --------------------------------------
 
-There are two ways to do this when streaming to MyRacesLive:
+There are two ways to do this when streaming to MyRaces.Live:
 
    **Option A: Scan the QR Code (recommended)**
 
@@ -75,7 +75,7 @@ There are two ways to do this when streaming to MyRacesLive:
 
        Streaming Address Configuration
 
-   The RTMP configuration step is crucial — make sure the Streaming Address and Stream Name/Code fields are populated per the instructions above!!
+   The RTMP configuration step is crucial — make sure the Streaming Address and Stream Name/Code fields are populated per the instructions above.
 
    If you want the camera to automatically start streaming to the configured destination when powered on, toggle the option "Auto streaming when power on", then click "Start Streaming." This will save your settings, even if you don't intend to stream immediately.
 
@@ -84,6 +84,6 @@ There are two ways to do this when streaming to MyRacesLive:
    If the connection fails, ensure you have a strong network signal reception and double-check that the stream destination is configured correctly 
    (it's easy to make a typo).
 
-   Confer :  :ref:`minea5_troubleshooting_network` to check if the issue is related to network connectivity.
+   See :ref:`minea5_troubleshooting_network` to check if the issue is related to network connectivity.
 
 

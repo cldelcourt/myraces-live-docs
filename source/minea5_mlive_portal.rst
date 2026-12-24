@@ -4,12 +4,10 @@
 Manage your MineA5 from the MyRaces.Live portal
 ======================================================================
 
-*Last Updated: August 25*
+*Last Updated: December 24*
 
-If you own a MineA5 camera from MineMedia, you can now connect your MineMedia
-(**MLive**) account directly to MyRaces.Live and manage your camera from the same
-portal you already use for your stream events — no more switching between the
-MLive app / web portal and the MyRaces.Live web portal.
+Connect your MineMedia (**MLive**) account to MyRaces.Live to manage your MineA5
+cameras from the same portal as your stream events.
 
 .. note::
    This feature is only for **MineA5 (MineMedia) cameras**.
@@ -48,6 +46,7 @@ Connecting your MLive account
 * Click **"Connect My MLive account"** and enter the **same username and password**
   you use for the MineMedia app (the "ID/PhoneNumber" starting with "999888..." and the "PWD" on the grey sticker of your MineA5
   booklet/guide). You do **not** need to create a new account.
+* Tick the consent box and click **"Connect My MLive Account"**.
 
 .. figure:: _static/images/mlive_integration/connect_mlive_form.png
     :align: center
@@ -106,9 +105,11 @@ code, or the short address with the stream code ``cam1``), and all other channel
 empty. When something doesn't match, you'll see a warning explaining what's wrong.
 
 * Click **"Fix channel configuration"** to have the portal correct it for you
-  automatically — it sets the right address on a streaming channel ("single 1" if a single active SIM card is detected or "bonded 1" if two active SIM cards are detected and you prefer to stream over both uplinks), clears the
-  others, and turns **auto-push-on-power-on** on for that channel (and off on the
-  rest). The camera must be **online** and **not currently streaming**.
+  automatically. The camera must be **online**.
+
+  * It sets the right address on one channel ("Single 1"), clears the others and turns **auto-push-on-power-on** on for that channel.
+  * With several active SIM cards, you can pick **"Bonded Network channel"** (both SIMs) or **"Single Network channel"**.
+  * A channel that is currently streaming is left untouched.
 
 .. tip::
    A brand-new camera with no channel configured at all is set up automatically
@@ -151,7 +152,8 @@ channel configuration"** clears that up.
 What you can do from the portal
 -------------------------------
 
-Once connected, open a camera to see its live status and controls.
+Once connected, click a camera in the **MineA5 Cameras** tab to see its **Status**
+and **Configuration** tabs.
 
 **Device status** — online / offline, battery level, and whether the camera is
 streaming or recording.
@@ -160,7 +162,7 @@ streaming or recording.
     :align: center
     :width: 80%
 
-    Device status: online, low battery, streaming stopped
+    Camera list: online, low battery, streaming stopped
 
 **Start / stop streaming and recording** — when the camera is online, you can start
 or stop the push stream and the on-device recording directly from the portal.
@@ -169,11 +171,11 @@ or stop the push stream and the on-device recording directly from the portal.
     :align: center
     :width: 80%
 
-    Streaming and recording status, with start / stop buttons
+    Status tab: streaming and recording status, with start / stop buttons
 
 .. note::
    To start streaming, make sure the stream event you scheduled for that camera is
-   **"ready"** first — otherwise the camera has nowhere to connect and the start
+   **"Ready"** first — otherwise the camera has nowhere to connect and the start
    will fail.
 
 **Live streaming settings** — edit the live encoder's **resolution**, **frame
@@ -201,10 +203,14 @@ Using your MineA5 camera in a stream event
 ------------------------------------------
 
 Once your MLive account is connected, your MineA5 cameras will show up when you
-**schedule or update a stream event** — in the **Source Camera** (primary) and
-**Secondary Camera** dropdowns, alongside your BYOD cameras.
+**schedule or update a stream event** — in the **Primary Camera** and
+**Secondary Camera (Optional)** dropdowns, under **MLive Cameras**.
 
-The workflow is exactly the same as before: pick your MineA5 camera as the primary
-(or secondary) source, and finish scheduling your event.
+Pick your MineA5 camera and finish scheduling your event.
+
+In your stream event's **CAMERA CONFIG** box, click the camera card to open the
+camera's status and controls without leaving the page. If the card shows
+"This camera's push-stream configuration needs attention", turn on your camera,
+open the card and click **"Fix channel configuration"**.
 
 

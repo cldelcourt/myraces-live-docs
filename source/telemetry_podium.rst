@@ -18,7 +18,7 @@ MyRaces.Live now supports ingesting live in-car telemetry data from your
 To do so, you will need:
 ------------------------
 
-* A **Podium Pro** (which includes API access for 3rd party systems). This is
+* A **Podium Pro** plan (which includes API access for 3rd party systems). This is
   your Podium plan and is separate from your MyRaces.Live subscription.
 * A **MyRaces.Live** account with a premium or pro subscription to access the
   overlay designer.
@@ -36,6 +36,12 @@ To do so, you will need:
    request.
 #. Once connected, you should see a list of your Podium devices appearing
    inside the Podium tab.
+
+.. figure:: _static/images/telemetry/podium_connected_accounts.png
+    :align: center
+    :width: 80%
+
+    Podium account connected
 
 .. Note::
     Each MyRaces.Live account can connect one Podium account, and a Podium
@@ -232,7 +238,7 @@ right one in the **Unit** dropdown and save.
 
 **I see "Some Podium permissions were not granted".**
     You unticked a permission on the Podium approval screen. Click
-    **Reconnect** and approve all permissions.
+    **Disconnect**, then **Connect Podium** and approve all permissions.
 
 **My device never shows "Receiving Data".**
     Check that the car is sending live data to Podium: in Podium, open your

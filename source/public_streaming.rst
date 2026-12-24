@@ -11,7 +11,7 @@ Checking the Live Stream Score of the track
 
 1. Use the `LiveStreaming Score Page <https://portal.myraces.live/livestreaming-score/>`_ to check the live stream score of the track you will be streaming from and know what to expect in terms of latency and stream quality.
 
-2. Adjust your streaming settings accordingly...
+2. Adjust your streaming settings accordingly.
 
 If the track is known to have poor coverage, consider using a lower resolution, FPS, and bitrate:
 
@@ -49,7 +49,7 @@ Print the :ref:`checklist` to make sure you have everything covered before headi
 Scheduling your streams for a race weekend
 -------------------------------------------
 
-If a race weekend is coming up, you can and should schedule your stream events ahead of time to save time during the race weekend.
+If a race weekend is coming up, schedule your stream events ahead of time to save time during the race weekend.
 
 It is recommended to schedule one stream event per day and to set the start time to an hour before the first session or before going to the grid, 
 and the stop time 30 minutes after the last session of the day. 
@@ -72,7 +72,7 @@ and the stop time 30 minutes after the last session of the day.
 | Sunday Race                 | 7AM        | 3:30PM    |
 +-----------------------------+------------+-----------+
 
-To see all your upcoming streams, go to the "Streams" page and click on the "Upcoming Streams" tab. 
+To see all your upcoming streams, go to **My Stream Events** and click on the "Upcoming Events" tab. 
 You can change the stream's scheduled start and stop times at any time before stream event goes live.
 Click on an event to expand it and see the details and possible actions.
 
@@ -87,8 +87,9 @@ Click on an event to expand it and see the details and possible actions.
     The timezone used during the stream creation is displayed next to the start and stop time fields and is based on the timezone of the device you are using to create the stream event.
 
 .. Note::
-    With a free account, you can create up to 3 upcoming stream events. 
-    If you have more than 3 sessions to stream, you can either upgrade to a premium/pro account or create your stream events as you go (the day before each event).
+    With a Basic (Free) account, you can have up to 3 upcoming or live stream events.
+    If you have more than 3 sessions to stream, you can either upgrade to Premium/Pro or create your stream events as you go (the day before each event).
+    Premium accounts can run up to 5 live streams at the same time, Pro accounts up to 10 (e.g., one per car for a multi-car team).
 
 .. Note::
     The same source camera cannot be used in two simultaneous stream events, and each event using the same camera needs to be scheduled at least 5 minutes apart.
@@ -108,9 +109,9 @@ If you haven't connected your YouTube account yet, see :ref:`multistreaming_yout
 Streaming to other destinations (Twitch, Facebook, Instagram, etc.)
 -------------------------------------------------------------------
 
-All users can save up to 3 custom RTMP/RTMPS destinations (Twitch, Facebook, Instagram, etc.) under **Stream Destinations > RTMP Destinations**.
+Premium and Pro users can save up to 3 custom RTMP/RTMPS destinations (Twitch, Facebook, Instagram, etc.) under **Stream Destinations > RTMP Destinations** (Basic users: YouTube only).
 
-The number of destinations you can use per stream depends on your subscription: **Free** and **Premium** users can select 1 destination per stream, while **Pro** users can select up to 3.
+The number of destinations you can use per stream depends on your subscription: **Basic (Free)** and **Premium** users can select 1 destination per stream, while **Pro** users can select up to 3.
 
 Follow the steps described here to set up custom destinations: :ref:`multistreaming_other_platforms`.
 
@@ -123,6 +124,8 @@ If you are using a manual YouTube stream key via a custom RTMP destination, you 
 
 For full instructions on handling long endurance races, refer to :ref:`multistreaming_youtube_12_hours`.
 
+A stream event can last up to 30 hours. For a longer race (e.g., a 36-hour endurance race), schedule two back-to-back stream events.
+
 
 .. _stream_event_advanced_settings:
 
@@ -131,8 +134,8 @@ Streaming at 1080p?
 
 When streaming at 1080p, make sure to update the settings of your stream event so that we know what resolution to start the stream with on YouTube/Other Platforms:
 
-1. In the Stream Event Creation/Update form, click on the "Camera" tab, then click on "Advanced Settings".
-2. Update the "Resolution" to match your streaming equipment settings. 
+1. In the Stream Event Creation/Update form, click on the "Camera" tab, then find "Advanced Settings".
+2. Update the "Stream Resolution" to match your streaming equipment settings. This can't be changed once the event is live.
 
 .. figure:: _static/images/getting_started/advanced_settings_1080p.png
         :align: center

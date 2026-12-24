@@ -12,10 +12,11 @@ Adding Telemetry to Your Stream
 The **Telemetry Box** is an overlay item that shows your car's live data. Add
 it to a custom overlay like any other item (see :ref:`overlay_designer`):
 
-#. Go to **Custom Overlays** and open or create an overlay.
+#. Go to **Overlay Designer > Custom Overlays** and open or create an overlay.
 #. Click the **+** sign at the position you want.
 #. Select **Telemetry Box** as the item type.
 #. Choose your tiles, layout and settings (see below), then click **Save Changes**.
+#. Click **Save** on the overlay.
 
 .. figure:: _static/images/telemetry/add_widget_type_telemetry.png
     :align: center
@@ -53,7 +54,7 @@ tile at most once.
 Layout
 ~~~~~~
 
-* **Stacked**: tiles in a column, from top to bottom. With 4 or 6 tiles you can
+* **Stacked**: tiles in a column, from top to bottom. With 4 tiles you can
   pick **A** (one column) or **B** (two columns, left to right then down).
 * **Lined up**: tiles side by side in one row, from left to right.
 
@@ -100,6 +101,12 @@ The **OVERLAY TIMING & TELEMETRY** box of your event now shows the device's
 name, its device ID and its data status badge. Once the event is live and your
 car is sending data, the badge shows **Receiving Data** and the Telemetry Box
 on your overlay fills in.
+
+.. figure:: _static/images/telemetry/overlay_timing_telemetry_box.png
+    :align: center
+    :width: 70%
+
+    OVERLAY TIMING & TELEMETRY box with a telemetry device
 
 You can change or remove the telemetry device at any time, even while the
 stream is live.

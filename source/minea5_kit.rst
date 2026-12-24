@@ -7,7 +7,12 @@ Activating your SIM Card
 
 The MineA5 requires a **physical nano-size SIM card**. E-SIMs are not supported.
 
-.. tip:: If you are an existing Verizon customer, we recommend you to text or call our Verizon partner Eric Kaul to get your SIM card activated.
+.. tip::
+    You can then set up a data plan subscription with Verizon by going to their store or calling our Verizon partner/reseller Eric Kaul (the less frustrating option).
+
+    .. image:: _static/images/minea5/eric_kaul.avif
+        :width: 400px
+        :alt: Eric Kaul
 
 Choosing a mobile data plan
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -152,14 +157,14 @@ Controlling the Camera Remotely
 -------------------------------
 
 
-Confer :ref:`minea5-mlive` for instructions on how to control your camera remotely using the MLive app.
+See :ref:`minea5-mlive` for instructions on how to control your camera remotely using the MLive app.
 
 You can also control your camera remotely **from the MyRaces.Live portal** — the same portal you use for your stream events — by connecting your MLive account: see :ref:`minea5-mlive-portal` (recommended).
 
 Streaming with the MyRaces.Live platform
 -----------------------------------------
 
-Confer :ref:`getting_started` for instructions on how to stream to the MyRaces.Live platform.
+See :ref:`getting_started` for instructions on how to stream to the MyRaces.Live platform.
 
 Setting Up Auto-Recording
 --------------------------
@@ -167,7 +172,7 @@ Setting Up Auto-Recording
 The MineA5 can record a local backup of the video footage on a Micro SD/TF card, 
 which is highly recommended as a backup in case of any streaming issues. 
 
-Confer :ref:`minea5_auto_recording` for instructions on how to set up auto-recording.
+See :ref:`minea5_auto_recording` for instructions on how to set up auto-recording.
 
 
 

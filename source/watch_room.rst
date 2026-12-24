@@ -31,10 +31,10 @@ Prerequisites
 
 * A **Premium** or **Pro** subscription.
 * To watch your own streams: a scheduled or live Stream Event (see :ref:`getting_started`).
-* To show live timing: a monitored race.
+* To show live timing: a race event to monitor.
 
 .. Note::
-    Premium users can watch the YouTube streams of their Stream Events. **Low Latency** streams and the PRO live timing columns are available to Pro users only (see :ref:`low_latency`).
+    Premium users can watch the YouTube streams of their Stream Events. **Low Latency** streams and the Pro live timing columns are available to Pro users only (see :ref:`low_latency`).
 
 Configuration Steps
 -------------------

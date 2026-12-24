@@ -1,25 +1,8 @@
-
-.. _tos:
+.. _whats_new_2026:
 
 ==========================
-2026 PLATFORM UPDATES
+2026
 ==========================
-
-In-Car Telemetry Overlay (Beta) - January 2
--------------------------------------------
-
-You can now show **live data from your car** on your stream overlay, updated in real time
-while you race: speed, RPM, gear, throttle, brake, water temperature and oil temperature.
-
-* **Connect your telemetry platform:** Podium (AutoSport Labs) is supported today.
-* **Add a Telemetry Box** to your custom overlay and choose which tiles to show.
-* **Assign your telemetry device** to a stream event: once the event is live, your car's data appears on the overlay.
-
-.. note::
-   This feature is in **beta** and available to **Premium** and **Pro** subscribers.
-
-For the full walkthrough, see :ref:`telemetry_overview`.
-
 
 Watch Room - December 22
 ------------------------
@@ -66,7 +49,7 @@ We recommend all MineA5 owners connect their account and verify their cameras on
 up front. For the full walkthrough, see :ref:`minea5-mlive-portal`.
 
 
-Connected YouTube — Automatic Stream Management - April 21st
+Connected YouTube — Automatic Stream Management - April 21
 --------------------------------------------------------------
 
 We are excited to announce a major platform update: **Connected YouTube**.

@@ -29,7 +29,7 @@ Pre-Race Preparation (At Home)
     * |checkbox| (MineA5) Auto-Recording is turned on (local backup).
 
 * |checkbox| **Power & Charging:**
-    * |checkbox| Equipmment fully charged.
+    * |checkbox| Equipment fully charged.
 
 Pack in Truck/Trailer
 ----------------------
@@ -71,7 +71,7 @@ At the Track
 
 
 * |checkbox| **Final Check:**
-    * |checkbox| In myraces.live portal, check orange/blue lines in "Stream Health."
+    * |checkbox| In myraces.live portal, check orange/blue lines in "Live Events Health."
     * |checkbox| Open link to YouTube/Facebook/Instagram to confirm it's live.
 
 After the Stream Ends
@@ -80,6 +80,6 @@ After the Stream Ends
 * |checkbox| **Equipment**
     * |checkbox| Turn off equipment.
     * |checkbox| Charge the equipment before the next event
-* |checkbox| **Static Streaming to Youtube/Facebook/Instagram**
+* |checkbox| **Manual stream key (RTMP) destinations**
     * |checkbox| Manually stop the streams on the platform.
 

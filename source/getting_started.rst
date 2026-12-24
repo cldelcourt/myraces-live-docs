@@ -4,7 +4,7 @@
 Scheduling Your First Test Stream
 ==================================================================
 
-*Last Updated: April 19*
+*Last Updated: December 24*
 
 This tutorial will guide you through scheduling a 45-minute test stream event to make sure your streaming equipment works with the platform 
 and teach you the basics of managing your stream events from the MyRaces.Live portal.
@@ -13,7 +13,7 @@ What you will need
 ------------------
 
 * A **computer or mobile device** to access the MyRaces.Live portal and manage your stream events.
-* A **streaming equipment** to send your live video feed to the platform. (e.g., MineA5, Yi4K+, LiveU Solo, StreamLabs, etc.)
+* **Streaming equipment** to send your live video feed to the platform. (e.g., MineA5, Yi4K+, LiveU Solo, StreamLabs, etc.)
 * A **YouTube Account with live streaming enabled**, connected to the MyRaces.Live platform (see `Connecting your YouTube Account`_ below).
 
 .. Note::
@@ -58,9 +58,9 @@ Adding a new team and drivers
 Creating at least one team and one driver is required before scheduling any stream event. 
 
 * Log in to the `portal.myraces.live <https://portal.myraces.live>`_ 
-* Go to **My Teams & Drivers** and create a new team.
-* On the same **My Teams & Drivers** page, create a new driver.
-* Add the new driver to your team.
+* Go to **My Teams & Drivers** and click **New Team**.
+* On the same page, click **New Driver**.
+* Add the new driver to your team with **+ Add driver to this team**.
 
 .. list-table::
    :widths: 50 50
@@ -91,10 +91,10 @@ Follow the instructions in :ref:`multistreaming_youtube` to connect your YouTube
 Then come back here to proceed with scheduling your first test stream event!
 
 
-New!!! - Connecting your MineMedia (MLive) account
----------------------------------------------------
+Connecting your MineMedia (MLive) account
+-----------------------------------------
 
-* **New:** Follow :ref:`minea5-mlive-portal` to connect your MineMedia (MLive) account to the portal so you can manage your MineA5 camera — check its status, validate its configuration, and control it — without leaving MyRaces.Live.
+* Follow :ref:`minea5-mlive-portal` to connect your MineMedia (MLive) account to the portal so you can manage your MineA5 camera — check its status, validate its configuration, and control it — without leaving MyRaces.Live.
 
 
 Scheduling a test stream event
@@ -106,34 +106,46 @@ Make sure you have your streaming equipment with you before starting this step a
 
 Using the left side menu, navigate to **My Stream Events**.
 
+.. note::
+   **"Schedule a Stream Event"** is only available once you have a team, a driver, a camera and a stream destination.
+
 Click on "Schedule a Stream Event" and complete the form as follows:
 
-* Under "Stream Details":
+* Under "Details":
     * Stream Name: Enter a name for your test stream (e.g., "Test Stream 1"). This name will also be used as the title of the YouTube Live broadcast on your connected channel.
     * Start Time: Leave it as is (current time).
     * End Time: Set it to 45 minutes after the start time.
-    * Connected Channel(s): Check the box next to your connected YouTube channel.
-    * Visibility: Select the visibility for your YouTube Live (Public, Unlisted, or Private).
+    * Select Connected Channel(s): Check the box next to your connected YouTube channel.
+    * Visibility on your channel(s)?: Select Public, Unlisted, or Private.
 
-Click on **"Add Overlay"** to move to the next step..
+.. figure:: _static/images/getting_started/schedule_stream_details.png
+        :align: center
+        :width: 50%
+
+        Schedule a Stream Event - Details
+
+.. note::
+   A channel marked **"Status: NOT ACTIVE!"** needs your attention: its YouTube connection expired or was revoked. Reconnect it under **Stream Destinations > YouTube Channels** (see :ref:`multistreaming_youtube`).
+
+Click on **"Add Overlay"** to move to the next step.
 
 * Under "Overlay":
     * Racing Team: Select your racing team from the dropdown menu
     * Driver: Select the current driver from the dropdown menu
     * Car Number: Enter the car number (this will be displayed in the overlay)
-    * Race Data Source: leave it to "-None-"
+    * Live Timing Source (Optional): leave "Select Event" empty
     * Custom Overlay: leave it to "Default"
 
-Click on **"Add Camera Info"** to move to the next step..
+Click on **"Add Camera Info"** to move to the next step.
 
 * Under "Camera":
-    * Source Camera: leave it to "My Default Camera".
+    * Primary Camera: select your camera (e.g., "My Default Camera").
 
-Finally, click on **"Start"**.
+Finally, click on **"Create"**.
 
-On the same page, navigate to the tab called **"Live Streams"**.
+On the same page, navigate to the tab called **"Live Events"**.
 
-There, you should see your stream event with the status "Live" and Infra Status updating from "Down" to "Deploying" (see picture below).
+There, you should see your stream event marked "Started" and its infra status updating from "Down" to "Deploying" (see picture below).
 
 .. figure:: _static/images/getting_started/stream_status_live_deploying.png
         :align: center
@@ -161,19 +173,19 @@ Configuring your streaming equipment with the RTMP URL
 While you're waiting for the stream event to be ready, let's find the RTMP URL that you will need to configure in your streaming equipment. 
 Every camera and streaming equipment is different, but the general idea is to configure your camera's RTMP URL to the one associated with your stream event.
 
-An MyRaces.Live RTMP URL looks like ``rtmp://1234.myraces.live/1234/cam1`` and is unique to the source camera (ex: "My Default Camera") you selected for your stream event.
+A MyRaces.Live RTMP URL looks like ``rtmp://1234.myraces.live/1234/cam1`` and is unique to the source camera (ex: "My Default Camera") you selected for your stream event.
 
 There are two locations in the portal where you can find the RTMP URL:
 
 * From the "My Stream Events" page:
     * Click on your live **Stream Event** to expand it (if it's not expanded already).
     * Scroll down to the **"CAMERA CONFIG"** box.
-    * Look for the "Full RTMP URL".
+    * Look for the "Full RTMP Address".
 
 * Or, from the "My Cameras" page:
     * Go to **My Cameras**.
     * Find your default camera (or the camera you are using for your test stream event).
-    * Look at the "Stream URL" column to find the full RTMP URL.
+    * The full RTMP URL is shown under the camera name.
 
 
 Equipment Specifics
@@ -184,7 +196,7 @@ Equipment Specifics
     * Refer to the :ref:`minea5-touchscreen` and :ref:`minea5-mlive` tutorials for detailed instructions on how to manually configure the RTMP URL and start streaming from the MineA5 camera.
 
 * **For Yi4K+ cameras:** 
-    * Use the "Show QR Code" button under **Cameras > Default Camera**.
+    * Use the **"QR Code for Yi4K+"** button on **My Cameras** or in the **"CAMERA CONFIG"** box.
 
 * **For other equipment (LiveU Solo, Prism Live, StreamLabs):**
     * If a "Stream Key/Code" is required by your equipment, use the short RTMP URL format (e.g., ``rtmp://1234.myraces.live/1234/``) and use ``cam1`` as the **Stream Key**.
@@ -192,7 +204,7 @@ Equipment Specifics
 Making sure you are "Live"
 --------------------------
 
-In the Live Streams tab, scroll down to the **"Live Streams Health"** under your Stream Event and click on the refresh icon. 
+Scroll down to **"Live Events Health"**, below your stream events, and click **"Refresh"**.
 
 .. figure:: _static/images/getting_started/stream_health_blue_line_up.png
         :align: center
@@ -204,12 +216,6 @@ The **blue line** represents the stream being sent from the MyRaces.Live platfor
 
 When there's no camera feed, the MyRaces.Live platform sends a "CAMERA OFFLINE" video feed.
 
-.. figure:: _static/images/getting_started/stream_health_orange_line_up.png
-        :align: center
-        :width: 100%
-
-        Stream Health - Orange Line Up and Blue Line Down
-
 
 Once your camera starts streaming, the **orange line** representing the input from your camera stream should start spiking up.
 
@@ -220,7 +226,7 @@ Once your camera starts streaming, the **orange line** representing the input fr
         Stream Health - Orange Line Up and Blue Line Down
 
 
-The blue line will then drops and start again (after a 15-20 seconds) as the platform switches from the "CAMERA OFFLINE" feed to your live camera feed.
+The blue line will then drop and start again (after 15-20 seconds) as the platform switches from the "CAMERA OFFLINE" feed to your live camera feed.
 
 .. figure:: _static/images/getting_started/stream_health_blue_and_orange.png
         :align: center
@@ -233,7 +239,7 @@ The blue line will then drops and start again (after a 15-20 seconds) as the pla
    If the orange line stays at zero, the platform is not receiving video. Check your network connection and the configured RTMP URL for any typos.
 
 .. note::
-   If the orange line comes up but the blue line stays at zero, even after 15-20 seconds, it usually means the RTMP destination is not entered correctly in your camera/streaming equipment. More specifically the stream key part, "cam1", is either missing from the URL, or wrong (you have entered a different stream key/name than "cam1"). Whatever equipment you are using, make sure the final RTMP streaming URL (URL+key) looks like this: "rtmp://1234.myraces.live/1234/cam1".
+   If the orange line comes up but the blue line stays at zero after 15-20 seconds, the stream key is usually missing or wrong. The full RTMP URL (URL + key) must end in "/cam1", e.g. "rtmp://1234.myraces.live/1234/cam1".
 
 Where to watch your stream?
 ---------------------------
@@ -281,19 +287,18 @@ Let's see how to add live timing data to your stream overlay.
         :align: center
         :width: 60%
 
-        Live Timing Box with Edit Icon
+        Update Team Info
 
 
-* Click on the "Edit" icon top right corner of the "Live Timing" box.
+* Click on the "Edit" icon top right corner of the "OVERLAY TIMING & TELEMETRY" box.
 
 .. figure:: _static/images/getting_started/stream_status_live_timing.png
         :align: center
         :width: 80%
 
-        Live Timing Box with Edit Icon
+        Overlay Timing & Telemetry Box with Edit Icon
 
-* In the form that opens, select "Race Monitor" as your live timing source
-* Search for and select the event called "Replay - 2015 US Open Masters Max"
+* In the form that opens, search for and select the event called "Replay - 2015 US Open Masters Max"
 * Click "Update"
 
 .. figure:: _static/images/getting_started/stream_update_timing_form.png
@@ -305,7 +310,7 @@ Let's see how to add live timing data to your stream overlay.
 
 Wait for about 15 seconds to see the live timing data in your stream overlay (current flag, lap times, gaps, etc.).
 
-.. figure:: _static/images/getting_started/stream_paused_data.png
+.. figure:: _static/images/telemetry/telemetry_overlay_example.png
         :align: center
         :width: 100%
 
@@ -345,9 +350,9 @@ Ending the Test Stream
 ----------------------
 
 Unless you extended the end time during the stream creation, the test stream is scheduled to last for 45 minutes. 
-Once it reaches the stop time, it automatically stops the YouTube Live on your connected channel, tears down the stream infrastructure, and moves the stream event to "Past Streams".
+Once it reaches the stop time, it automatically stops the YouTube Live on your connected channel, tears down the stream infrastructure, and moves the stream event to "Past Events".
 
-You can always use the **"End Stream"** button if you want to end a stream event before the schedule end time.
+You can always use the **"End Now"** button if you want to end a stream event before the schedule end time.
 
 
 .. figure:: _static/images/getting_started/stream_status_stopping.png

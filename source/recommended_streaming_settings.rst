@@ -8,7 +8,7 @@ H.264 and H.265 (HEVC) Bitrate Guide
 
 How to adjust the FPS, resolution and bitrate to get a smooth stream?
 
-* Start with these baseline settings: 720p, 30FPS, 25000 Kbps (use H.265 if your camera supports it).
+* Start with these baseline settings: 720p, 30FPS, 2500 Kbps (use H.265 if your camera supports it, H.264 in hot endurance races).
 * Stream is choppy? -> stop the stream, decrease the bitrate to 1500 Kbps, start the stream again.
 * Stream is still choppy? -> stop the stream, decrease the resolution to 480p and the bitrate to 1200 Kbps, start the stream again.
 

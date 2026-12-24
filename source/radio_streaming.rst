@@ -19,7 +19,7 @@ Run an audio cord to an in-car camera or audio recording device (ex: your MineA5
 * The SRC RaceAudio adaptor has a 3.5mm audio input and audio output for connecting to a camera or recording device
 * The input jack "IN" is perfect for connecting a RACEceiver or other listening device when required to monitor the tower or race control
 * The audio output jack "OUT" will connect the driver's microphone audio and in-car radio's communications to the camera system
-* Incoming Mic Gain adjustment (located at the back of unit) is to control Crew Radio incoming voice to match with incar sound and driver voice.
+* Incoming Mic Gain adjustment (located at the back of unit) is to control Crew Radio incoming voice to match with in-car sound and driver voice.
 
 .. Note::
     With this setup, the driver's microphone is always on and we can hear the driver at all times.
