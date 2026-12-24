@@ -6,6 +6,11 @@ Podium
 
 *Last Updated: December 7*
 
+.. image:: _static/images/telemetry/podium_logo.png
+    :align: center
+    :width: 25%
+    :alt: Podium
+
 MyRaces.Live supports devices that send live data to **Podium**, the AutoSport
 Labs telemetry platform (for example Podium Connect or a RaceCapture device).
 
@@ -134,6 +139,12 @@ On **My Telemetry**, click your device. The **Status** tab shows the live values
 received from your device, refreshed every few seconds, while the car is
 sending data to Podium.
 
+.. figure:: _static/images/telemetry/status_tab_example.png
+    :align: center
+    :width: 90%
+
+    Status tab: live values from your device
+
 Checking the channel mapping
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -152,6 +163,12 @@ click **Refresh**. If you change your device's configuration, the list updates
 after the car has run a new session.
 
 Channels your device sends that don't feed any tile are listed under the table.
+
+.. figure:: _static/images/telemetry/configuration_tab_example.png
+    :align: center
+    :width: 90%
+
+    Configuration tab: the Overlay Channels card
 
 Mapping a channel yourself
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
