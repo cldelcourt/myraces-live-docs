@@ -8,7 +8,8 @@ In-Car Telemetry Overlay (Beta)
 
 .. Warning::
     This feature is currently in **beta** and available to **Premium** and
-    **Pro** subscribers.
+    **Pro** subscribers. The official release date is Jan 2nd 2027.
+    If you would like to test it before the official release, please contact our support team.
 
 Show live data from your car on your stream overlay, updated in real time
 while you race: speed, RPM, gear, throttle, brake, water temperature and oil

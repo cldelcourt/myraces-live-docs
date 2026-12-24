@@ -14,6 +14,7 @@ MyRaces.Live now supports ingesting live in-car telemetry data from your
     :width: 25%
     :alt: Podium
     :class: podium-logo
+    :target: https://podium.live/
 
 To do so, you will need:
 ------------------------
