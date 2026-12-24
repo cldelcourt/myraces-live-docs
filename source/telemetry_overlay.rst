@@ -4,7 +4,7 @@
 Adding Telemetry to Your Stream
 ========================================================================
 
-*Last Updated: December 8*
+*Last Updated: December 24*
 
 1. Adding a Telemetry Box to your overlay
 -----------------------------------------
@@ -15,7 +15,13 @@ it to a custom overlay like any other item (see :ref:`overlay_designer`):
 #. Go to **Custom Overlays** and open or create an overlay.
 #. Click the **+** sign at the position you want.
 #. Select **Telemetry Box** as the item type.
-#. Choose your tiles, layout and settings (see below), then click **Save**.
+#. Choose your tiles, layout and settings (see below), then click **Save Changes**.
+
+.. figure:: _static/images/telemetry/add_widget_type_telemetry.png
+    :align: center
+    :width: 50%
+
+    Telemetry Box in the Overlay Type list
 
 Tiles
 ~~~~~
@@ -23,6 +29,12 @@ Tiles
 Click **+** next to a tile in **Select Tiles** to add it to **Your Selection**.
 Use the arrows to change the order and **×** to remove a tile. A box holds each
 tile at most once.
+
+.. figure:: _static/images/telemetry/telemetry_widget_select_tiles.png
+    :align: center
+    :width: 50%
+
+    Select Tiles: click + to add a tile to your box
 
 +--------------+-------------------------------------------------------------+
 | Tile         | Shows                                                       |
@@ -61,6 +73,12 @@ These settings appear only when a tile that uses them is in your box:
   at which the gauge turns amber and then red. Defaults: water 110 / 118 °C
   (230 / 244 °F), oil 120 / 140 °C (248 / 284 °F). Click a default value to
   use it again.
+
+.. figure:: _static/images/telemetry/add_telemetry_overlay_widget_popup.png
+    :align: center
+    :width: 50%
+
+    A Lined up box with three tiles, its preview and Tile Settings
 
 These settings belong to this box, so set them to match your car. Changes to
 an overlay used in a live stream show on air within about 20 seconds.
@@ -126,7 +144,7 @@ it. It applies to this stream event only.
     Check the **Unit** column in your device's channel mapping. To change the
     units viewers see, edit the Telemetry Box's **Tile Settings**.
 
-**The gauges change colour at the wrong time.**
+**The gauges change color at the wrong time.**
     Set **Max RPM** and the **Warning** / **Severe** temperatures in the
     Telemetry Box's **Tile Settings** to match your car.
 

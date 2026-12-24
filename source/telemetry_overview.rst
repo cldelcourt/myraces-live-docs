@@ -4,7 +4,7 @@
 In-Car Telemetry Overlay (Beta)
 ========================================================================
 
-*Last Updated: December 8*
+*Last Updated: December 24*
 
 .. Warning::
     This feature is currently in **beta** and available to **Premium** and
@@ -13,6 +13,12 @@ In-Car Telemetry Overlay (Beta)
 Show live data from your car on your stream overlay, updated in real time
 while you race: speed, RPM, gear, throttle, brake, water temperature and oil
 temperature.
+
+.. figure:: _static/images/telemetry/telemetry_overlay_example.png
+    :align: center
+    :width: 90%
+
+    A Telemetry Box at the top of an in-car stream
 
 Supported telemetry platforms
 -----------------------------

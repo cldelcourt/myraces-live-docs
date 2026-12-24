@@ -4,7 +4,7 @@
 Podium
 ========================================================================
 
-*Last Updated: December 7*
+*Last Updated: December 24*
 
 .. image:: _static/images/telemetry/podium_logo.png
     :align: center
@@ -72,9 +72,6 @@ Each device in the list shows:
 * **Its device ID**, starting with ``POD``. Quote it if you contact support.
 * **A data status badge**: **Receiving Data**, **No Data**, or **No Data Yet**
   (never received any data).
-
-To see live data from a device, click it in the list while the car is sending
-data to Podium. The device status shows the live values within a few seconds.
 
 Adding a new device or renaming one in Podium
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -152,7 +149,7 @@ Open the **Configuration** tab. The **Overlay Channels** card lists each overlay
 tile and the Podium channel that feeds it:
 
 * **Overlay Tile Channel**: the tile on your overlay.
-* **Your Podium Channel**: **Auto (OilTemp)** means the channel was recognized
+* **Your Podium Channel**: **Auto (EngineTemp)** means the channel was recognized
   automatically. **Auto (not recognized)** means no matching channel was
   found, and that tile will show "--" on air.
 * **Unit**: the unit your device sends this channel in.
