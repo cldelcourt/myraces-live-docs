@@ -4,7 +4,7 @@
 FAQ
 ========================================================================
 
-*Last Updated: April 09*
+*Last Updated: December 24*
 
 
 .. contents:: Table of Contents
@@ -26,7 +26,7 @@ Can I use your kit in open cockpit cars?
 
 **In Short:** Yes but not under heavy rain without additional protection
 
-Our kits can be mounted on 1.5'' to 2'' roll bars. For open cockpits, we recommend using an additional accessory to protect the camera lens from debris (see Ressource > Tutorials > "Using the MineA5 in open cockpit cars, and how to protect the camera lens."). We do not recommend using the camera in open cockpit cars under heavy rain or, if you do so, to find a way to protect it from the rain.
+Our kits can be mounted on 1.5'' to 2'' roll bars. For open cockpits, we recommend using an additional accessory to protect the camera lens from debris (see Resource > Tutorials > "Using the MineA5 in open cockpit cars, and how to protect the camera lens."). We do not recommend using the camera in open cockpit cars under heavy rain or, if you do so, to find a way to protect it from the rain.
 
 Can I use your kit in off road racing cars?
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -48,12 +48,14 @@ Do any SIM card and mobile plan work with your streaming camera?
 The MineA5 requires a nano size SIM card. E-sims are not supported. For the best streaming experience, we recommend using a high speed, high priority, unlimited mobile data plan. 
 
 **Tested Service Providers:**
+
 * USA: Verizon, AT&T, T-Mobile
 * Australia: Telstra
 * Belgium: Spectrum and Proximus
 * Brazil: Claro
 
 **Known NOT to work:**
+
 * Canada: Bell and Telus (Canada users should use an external hotspot over Wi-Fi or a US SIM with free roaming).
 
 *Note: If your SIM card is locked by a PIN code, remove it before transferring to the MineA5.*
@@ -148,9 +150,9 @@ Includes restreaming to YouTube, a monitoring dashboard, up to 3 scheduled strea
 When I stream with MyRaces.live, do I have to have my own YouTube channel?
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-**In Short:** No
+**In Short:** Yes
 
-By default, all streams are available on the MyRaces.Live YouTube account (publicly or unlisted).
+Connect your own YouTube channel, or add an RTMP destination (see :ref:`multistreaming_youtube`).
 
 Can I stream to other platforms than Youtube?
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -162,7 +164,7 @@ Premium supports 1 custom destination; Pro supports up to 3 (Twitch, Facebook, I
 Do you support long races (ex: 25hours)?
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-**In Short:** Yes (Max 48 hours)
+**In Short:** Yes (Max 30 hours per stream event)
 
 If a stream is >12 hours, we automatically create multiple YouTube Lives so replays remain accessible (since YouTube limits replays to 12-hour segments).
 
@@ -193,7 +195,7 @@ Live Timing Overlay
 How does the driver information get setup?
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-**In Short:** Update the "current driver" field in the portal.
+**In Short:** Use the "Change Current Driver" dropdown in the "MY TEAM" box of your stream event.
 
 You provide and can update driver information at any time via the MyRaces.Live Web UI.
 
@@ -207,13 +209,13 @@ Our system integrates with live timing systems and uses your car number/class to
 Can it receive CAN data or GPS location for overlay?
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-**In Short:** No (Not yet)
+**In Short:** Yes (Beta)
 
-We are currently working on adding CAN data and GPS support using 3rd party hardware. Stay tuned!
+Live in-car data (speed, RPM, gear, pedals, temperatures) can be shown on your overlay with a Podium device. See :ref:`telemetry_overview`.
 
-What should I select as race source data?
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+What should I select as live timing source?
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-**In Short:** Leave empty or select a live timing app/event.
+**In Short:** Select your race event, or leave it empty.
 
-If your live timing is not shared publicly, leave this field empty. Note that we only list events that are currently "Live."
+Search for your race in "Select Event" (live events are listed first). If your live timing is not shared publicly, leave it empty.

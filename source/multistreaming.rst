@@ -19,7 +19,7 @@ MyRaces.Live does not host your live streams on its own servers. Instead, the pl
 
 Here's how the streaming destinations compare between subscription tiers:
 
-All users can save up to 3 custom RTMP destinations under **Stream Destinations > RTMP Destinations**. The number of destinations that can be **used per stream event** depends on your subscription:
+All users can save up to 3 custom RTMP destinations under **Stream Destinations > RTMP Destinations** (Basic users: YouTube only). The number of destinations that can be **used per stream event** depends on your subscription:
 
 +------------------+---------------------------------------------------------------------+
 | **Basic (Free)** | 1 destination per stream                                            |
@@ -42,7 +42,7 @@ Streaming to your own YouTube account
 Enabling live streaming on your YouTube account
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-* **Using your laptop**, go to `YouTube Studio <https://studio.youtube.com/>`_ (do no try to do this from your phone, it won't work).
+* **Using your laptop**, go to `YouTube Studio <https://studio.youtube.com/>`_ (do not try to do this from your phone, it won't work).
 * Make sure the account you're logged in with is the one you want to stream from. If not, **switch to the correct account** by clicking on your profile picture in the top right corner then "Switch account".
 * Once on the correct account, click on **"Create"** (camera icon with a plus sign) in the top right corner.
 * Then, select **"Go live"** to access the YouTube Studio live streaming dashboard.
@@ -56,7 +56,7 @@ Enabling live streaming on your YouTube account
 "Connected YouTube" vs "Manual YouTube Stream Key"
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Comparison table between option A (Connected YouTube) and option B (Manual YouTube Stream Key) as it stands today:
+Comparison table between option A (Connected YouTube) and option B (Manual YouTube Stream Key):
 
 +-----------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------+
 |                             | **Option A: Connect your YouTube Account**                                                                                                       | **Option B: Manual YouTube Stream Key**                                               |
@@ -77,10 +77,6 @@ Comparison table between option A (Connected YouTube) and option B (Manual YouTu
 | **Visibility Control**      | You can choose the visibility of your YouTube Live (Public, Unlisted, Private) when scheduling your stream event.                                | You manage the visibility manually in YouTube Studio for each YouTube live.           |
 |                             | We will honor and keep the visibility in sync until the event is past.                                                                           |                                                                                       |
 +-----------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------+
-
-
-.. Note::
-    Note that as we get more user feedback, we may start developing more capabilities around the connected YouTube Account.
 
 
 Option A: Connect your YouTube Account (Recommended)
@@ -123,7 +119,7 @@ Then, follow these steps to connect your YouTube account to MyRaces.Live:
 3. Verify your connection
 """""""""""""""""""""""""
 
-* In the connected accounts list, click the **"Test Connection"** button next to your channel.
+* In the connected accounts list, click the **"Test/Refresh"** button next to your channel.
 * A successful test confirms that your connection is healthy and that live streaming is enabled on your channel.
 
 .. Tip::
@@ -177,7 +173,7 @@ If you prefer to manage your YouTube lives manually, you can set up a custom RTM
 * Open your Stream:
     1. Click on the "Stream Settings" tab under the preview window.
     2. Set **"Enable Auto-Start" to ON**
-        * So that the stream automatically goes live when you start sending data)
+        * So that the stream automatically goes live when you start sending data
     3. Set **"Enable Auto-Stop" to OFF**
         * So that the stream won't automatically end if you stop sending data for a short period, as connection drops may happen at race tracks.
     4. Click on **"Copy"**, next to the Stream Key to copy it to your clipboard, you will need it for the next step.
@@ -204,7 +200,7 @@ From there, you can set up a destination and then use that destination for any s
 
 **To configure a new stream destination:**
 
-1. Optionally enter a destination name, for example "My YouTube Account"
+1. Enter a destination name, for example "My YouTube Account"
 2. Select the type of service you want to stream to, in this case, "YouTube"
 3. The Stream URL is auto-populated based on the service you select.
 4. Paste your previously copied YouTube Stream Key there.
@@ -312,10 +308,10 @@ Here's how each of these popular streaming platforms works, and how they compare
     For Instagram, we currently only support streaming to 1 account at a time per Stream Event (you cannot restream to multiple Instagram accounts at the same time for the same event). 
 
 
-Restrictions:
-You need a **Professional Instagram account** to go live with a live streaming camera that is not your phone (or when streaming from an external software like MyRaces.Live)
+**Restrictions:** you need a **Professional Instagram account** to go live with a live streaming camera that is not your phone (or when streaming from an external software like MyRaces.Live)
 
-How to get an Instagram Professional Account:
+**How to get an Instagram Professional Account:**
+
 * Open Instagram.com on your desktop.
 * Click ☰ More.
 * Click Settings.

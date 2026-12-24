@@ -18,7 +18,7 @@ Frontside
 
 The MineA5 is an all-in-one streaming solution. It films, encodes, and transmits your video feed directly via 4G or Wi-Fi. It supports simultaneous local recording and live streaming, ensuring you always have a high-quality backup of your race saved to the SD card.
 
-The two **SMA connectors** in the picture are specific to the MyRaces.Live kit and allows to connect different types of 4G antennas based on your needs (e.g., a compact interior antenna, or a high-gain roof-mounted antenna). 
+The two **SMA connectors** in the picture are specific to the MyRaces.Live kit and let you connect different types of 4G antennas based on your needs (e.g., a compact interior antenna, or a high-gain roof-mounted antenna). 
 
 Each SMA connector corresponds to a different 4G interface: 4G-1 and 4G-2. These two 4G interfaces can be aggregated/bonded to maximize the upload bandwidth when streaming. Each 4G interface takes a nano-sized SIM card that can be inserted on the side (see "Side Ports" picture).
 
@@ -142,7 +142,7 @@ One of the camera's best features is the ability to control all the settings and
 
 
 .. Warning::
-    Not to be confused with the MyRaces.Live Portal which used to schedule your Stream Events!
+    Not to be confused with the MyRaces.Live Portal which is used to schedule your Stream Events!
 
 How it works:
 
@@ -214,7 +214,7 @@ Likewise, if you have a bad connection at the track, consider reducing the resol
 If you are streaming to MyRaces.Live, make sure to:
 
 1. Adjust the settings of your Stream Event accordingly BEFORE YOUR EVENT GOES LIVE, so that we can restream your video with the matching resolution (720p or 1080p) to your YouTube channel and other destinations.
-(see :ref:`stream_event_advanced_settings` for instructions).
+   (see :ref:`stream_event_advanced_settings` for instructions).
 2. Create and select a Custom Overlay with that resolution (720p or 1080p) to make sure your overlay looks good on the stream.
 
 +--------------------+---------------------+
@@ -233,13 +233,13 @@ If you are streaming to MyRaces.Live, make sure to:
 | 360p 30fps         | 1000 Kbps           |
 +--------------------+---------------------+
 
-MyRacesLive Stream Event > Camera > Advanced Settings
+MyRaces.Live Stream Event > Camera > Advanced Settings
 
 .. figure:: _static/images/getting_started/advanced_settings_secondary_camera.png
     :align: center
     :width: 60%
 
-    MyRacesLive Stream Event Camera Advanced Settings
+    MyRaces.Live Stream Event Camera Advanced Settings
 
 Note that your streaming resolution can be different than your recording resolution. You can stream at 720p, and decide to record your video locally at 1080p.
 
@@ -259,6 +259,8 @@ Where to change settings:
 
 Using H.265/HEVC encoding
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+H.265 gives better compression. Use H.264 in hot endurance races.
 
 Where to change settings:
 
@@ -352,8 +354,8 @@ Use the video flip option to flip the image when mounting the camera upside down
 * **On Camera Touchscreen:** General Settings > Camera
 * **On MLive App:** More Settings > Camera Set
 
-Video Brightness/Contrast/Hue/Chrome
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Video Brightness/Contrast/Hue/Saturation
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 * **On Camera Touchscreen:** General Settings > Camera
 * **On MLive App:** More Settings > Camera Set

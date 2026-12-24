@@ -4,11 +4,11 @@
 Managing Your Subscriptions
 ========================================================================
 
-*Last Updated: April 19*
+*Last Updated: December 23*
 
 MyRaces.Live offers three subscription tiers: **Basic (Free)**, **Premium**, and **Pro**. You can view your current subscription, upgrade, downgrade, or cancel at any time from the **Subscriptions** page in the portal.
 
-To access the Subscriptions page, go to **Account > Subscriptions** in the portal sidebar.
+To access the Subscriptions page, go to **Settings > My Subscriptions** in the portal sidebar.
 
 
 Plans and Pricing
@@ -19,7 +19,7 @@ Basic (Free)
 
 The Basic tier is free and includes:
 
-* Up to 3 live stream events at a time
+* Up to 3 scheduled stream events at a time (upcoming and live)
 * Overlay live race data
 * Pause stream with custom messages
 * Stream to 1 destination per stream (Connected YouTube channel)
@@ -38,11 +38,14 @@ The Premium tier unlocks full overlay customization. Pricing:
 Premium includes everything in Basic, plus:
 
 * Unlimited number of stream events
+* Up to 5 live streams at the same time
 * Use 1 destination per stream (Connected YouTube channel or any custom RTMP/RTMPS destination)
 * Create personalized overlays per stream event
 * Upload and overlay your logos
 * Generate and overlay your QR codes
-* Overlay two camera feeds into one (picture in picture) - Beta Version
+* Overlay two camera feeds into one (picture in picture)
+* Overlay live in-car telemetry from your car - Beta Version
+* Access to Watch Room: build displays with several live streams (e.g. in-car + main broadcast) and live timing, then share a public link so your fans can follow along
 
 Pro
 ~~~
@@ -55,21 +58,22 @@ The Pro tier unlocks complete multistreaming support. Pricing:
 
 Pro includes everything in Premium, plus:
 
+* Up to 10 live streams at the same time
 * Use up to 3 destinations per stream (any combination of connected YouTube channels and custom RTMP/RTMPS destinations)
 * Access to live timing data including calculated data for strategy (pits insight, stints duration, expected lap times and delta, gained positions, etc.)
-* Access low latency video streams
+* Watch Room with low latency streams and race overlay
 
 .. Note::
-    All users (including Basic) can save up to 3 custom RTMP destinations under **Stream Destinations > RTMP Destinations**. The subscription tier determines how many destinations can be **used per stream event**.
+    All users (including Basic) can save up to 3 custom RTMP destinations under **Stream Destinations > RTMP Destinations**. Basic users can only save YouTube destinations. The subscription tier determines how many destinations can be **used per stream event**.
 
 
 Subscribing to Premium or Pro
 ------------------------------
 
-1. Go to **Account > Subscriptions** in the portal.
+1. Go to **Settings > My Subscriptions** in the portal.
 2. Under **Plans and Pricing**, find the Premium or Pro card.
 3. Select your preferred billing frequency: **Monthly**, **Every 6 months**, or **Yearly**.
-4. Click **"Subscribe"**.
+4. Click **"Subscribe"** (Premium users upgrade to Pro with **"Manage my subscription"**, see below).
 5. You will be redirected to a secure Stripe checkout page to complete the payment.
 6. Once payment is confirmed, you will be redirected back to the portal and your new subscription will be active immediately.
 
@@ -94,7 +98,7 @@ Upgrading, Downgrading, or Cancelling
 
 If you have an active Stripe subscription:
 
-1. Go to **Account > Subscriptions**.
+1. Go to **Settings > My Subscriptions**.
 2. Under your current subscription, click **"Manage my subscription"**.
 3. You will be redirected to the Stripe Customer Portal where you can:
 

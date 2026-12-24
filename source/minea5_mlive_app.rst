@@ -21,7 +21,7 @@ Downloading the MLive App on Android or iPhone
 
     MLive App QR Code
 
-After installing the MLive App, you can directly log in using the username and password provided with your MyRacesLive livestreaming kit (look for the grey sticker on your MineA5 Guide, use the "ID" in the "username"/"phone number" field, and "PWD" in the "password" field). You do not need to create a new account.
+After installing the MLive App, you can directly log in using the username and password provided with your MyRaces.Live livestreaming kit (look for the grey sticker on your MineA5 Guide, use the "ID" in the "username"/"phone number" field, and "PWD" in the "password" field). You do not need to create a new account.
 
 Once you're logged in, you can add your camera by clicking on "Add Device" in the top right corner and scanning the QR code displayed on the grey sticker or the QR code on your camera. 
 Enter a name for your camera and click "Add Device".
@@ -66,7 +66,7 @@ Click on Common Settings > Live Stream and configure the following streaming set
 * BitRate Control: CBR
 * Encoding ProFile: Main
 * Frame Interval: 3
-* Encoding Type: H.265 (make sure the camera firmware version is >= 1.0.2.6 when using H.265).
+* Encoding Type: H.265 (make sure the camera firmware version is >= 1.0.2.6 when using H.265). Use H.264 in hot endurance races.
 
 
 .. figure:: _static/images/minea5_mlive/common_settings.png
@@ -130,7 +130,7 @@ Once the destination is configured:
 
 If the camera successfully connects to the RTMP destination and starts streaming, a green LED will begin blinking next to the cloud icon on the camera, and the "Channel binding 1" box in the MLive app will turn green.
 
-On the MyRaces.Live `My Stream Events page <https://portal.myraces.live/erb_network/mystreams/>`_, scroll down to "Stream Health", click on the refresh icon and check if the orange line is going up: this indicates the stream from the camera is being received. After 20/30 seconds, you should see the blue line going up as well, which indicates the stream is being sent to your connected YouTube channel, as well as any custom destinations you have configured.
+On the MyRaces.Live `My Stream Events page <https://portal.myraces.live/erb_network/mystreams/>`_, scroll down to "Live Events Health", click on "Refresh" and check if the orange line is going up: this indicates the stream from the camera is being received. After 20/30 seconds, you should see the blue line going up as well, which indicates the stream is being sent to your connected YouTube channel, as well as any custom destinations you have configured.
 
 .. figure:: _static/images/minea5_mlive/stream_health.png
     :align: center

@@ -1,13 +1,12 @@
 .. _picture_in_picture:
 
 ========================================================================
-Picture-in-Picture Streaming (Beta)
+Picture-in-Picture Streaming
 ========================================================================
 
-*Last Updated: April 19*
+*Last Updated: December 24*
 
-.. Warning::
-    This feature is currently in **beta** and available to **Premium** and **Pro** subscribers.
+This feature is available to **Premium** and **Pro** subscribers.
 
 If you're running multiple cameras, you can now combine two video inputs into a single stream — perfect for capturing both front and rear views simultaneously. The secondary camera feed is displayed as a smaller picture-in-picture window in the top-right corner of your main stream.
 
@@ -30,22 +29,21 @@ Configuration Steps
 1. Create a secondary camera
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-* Navigate to **Race Streaming > Cameras**.
-* Click on **"New Camera"**.
+* Navigate to **My Cameras** and open the **BYOD Cameras** tab (or bind a second MineA5 with **"Bind New Camera"**).
+* Click on **"Add RTMP Camera"**.
 * Enter a name for your secondary camera (e.g., "Rear Cam") and click **"Create"**.
 
 2. Schedule a stream event with the secondary camera
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-* Navigate to **Schedule Streams > Streams**.
+* Navigate to **My Stream Events**.
 * Click on **"Schedule a Stream Event"**.
 * Fill in the form as usual.
-* Select your **main camera** as the source camera.
-* Click on **"Advanced settings"**.
-* Select your secondary camera in the **"Secondary Camera"** field.
-* Click **"Start"**.
+* Select your **main camera** in **"Primary Camera"**.
+* Under **"Advanced Settings"**, select your secondary camera in **"Secondary Camera (Optional)"**.
+* Click **"Create"**.
 
-.. figure:: _static/images/pip/advanced_settings_secondary_camera.png
+.. figure:: _static/images/getting_started/advanced_settings_secondary_camera.png
     :align: center
     :width: 60%
 
@@ -59,7 +57,7 @@ When the Stream Event infra status shows **"Ready"**:
 * Start streaming from your **main camera** as usual, using the RTMP URL associated with that camera.
 * Start streaming from your **secondary camera** using the RTMP URL associated with your secondary camera.
 
-You can find the RTMP URL associated with each camera under the Stream Event > **"CAMERA CONFIG"** box, or on the **Race Streaming > Cameras** page.
+You can find the RTMP URL associated with each camera under the Stream Event > **"CAMERA CONFIG"** box, or on the **My Cameras** page.
 
 .. figure:: _static/images/pip/camera_config_dual.png
     :align: center

@@ -1,5 +1,7 @@
 :orphan:
 
+.. TODO: fill in the empty sections, then add this page to index.rst.
+
 .. _troubleshooting:
 
 ========================================================================

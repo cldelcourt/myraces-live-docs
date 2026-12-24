@@ -109,3 +109,7 @@
         display: none !important;
     }
 }
+
+.rst-content img.podium-logo {
+    margin: 24px auto 40px;
+}

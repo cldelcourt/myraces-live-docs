@@ -11,9 +11,15 @@ MyRaces.Live Documentation
 
 .. toctree::
    :maxdepth: 2
+   :caption: What's New:
+
+   whats_new_2027
+   whats_new_2026
+
+.. toctree::
+   :maxdepth: 2
    :caption: Getting Started:
 
-   tos
    getting_started
    public_streaming
 
@@ -24,10 +30,19 @@ MyRaces.Live Documentation
    multistreaming
    overlay_designer
    picture_in_picture
+   watch_room
    low_latency
    radio_streaming
    subscriptions
    user_profile
+
+.. toctree::
+   :maxdepth: 2
+   :caption: In-Car Telemetry Overlay (Beta):
+
+   telemetry_overview
+   telemetry_podium
+   telemetry_overlay
 
 .. toctree::
    :maxdepth: 2
