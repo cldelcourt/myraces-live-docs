@@ -79,6 +79,8 @@ To resize an overlay item:
 * Click on the item
 * Drag and drop the handle to resize it
 
+To move an overlay item, drag and drop it to an empty position.
+
 Use the "Change Background" button to visualize your overlay with different in-car pictures.
 
 To change the default stroke color of the overlay:
