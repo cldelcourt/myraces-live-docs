@@ -84,6 +84,8 @@ These settings appear only when a tile that uses them is in your box:
 These settings belong to this box, so set them to match your car. Changes to
 an overlay used in a live stream show on air within about 20 seconds.
 
+.. _telemetry_assign_device:
+
 2. Assigning a telemetry device to a stream event
 -------------------------------------------------
 

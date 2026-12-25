@@ -34,4 +34,4 @@ How it works
 #. **Add a Telemetry Box to your custom overlay** and choose which tiles to
    show. See :ref:`telemetry_overlay`.
 #. **Assign your telemetry device to a stream event.** Once the event is live,
-   your car's data appears on the overlay. See :ref:`telemetry_overlay`.
+   your car's data appears on the overlay. See :ref:`telemetry_assign_device`.
