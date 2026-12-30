@@ -1,3 +1,6 @@
+.. meta::
+   :description: New MyRaces.Live features released in 2027, including the In-Car Telemetry Overlay beta.
+
 .. _whats_new_2027:
 
 ==========================

@@ -1,3 +1,6 @@
+.. meta::
+   :description: Add a Telemetry Box to your overlay, assign a device and line up the data with the video.
+
 .. _telemetry_overlay:
 
 ========================================================================

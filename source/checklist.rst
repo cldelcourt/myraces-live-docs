@@ -1,3 +1,6 @@
+.. meta::
+   :description: A printable checklist for live streaming a race weekend, from home prep to after the stream ends.
+
 .. _checklist:
 
 ============================================

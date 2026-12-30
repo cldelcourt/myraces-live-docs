@@ -1,3 +1,6 @@
+.. meta::
+   :description: Share your stream with broadcasters and fans, and update your password and avatar.
+
 .. _user_profile:
 
 ========================================================================

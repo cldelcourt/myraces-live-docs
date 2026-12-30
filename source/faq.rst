@@ -1,3 +1,6 @@
+.. meta::
+   :description: Answers to common questions about the MyRaces.Live streaming kit, SIM cards and streaming.
+
 .. _faq:
 
 ========================================================================

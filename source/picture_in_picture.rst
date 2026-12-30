@@ -1,3 +1,6 @@
+.. meta::
+   :description: Stream two cameras at once with a picture-in-picture layout.
+
 .. _picture_in_picture:
 
 ========================================================================

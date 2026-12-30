@@ -1,3 +1,6 @@
+.. meta::
+   :description: Create your account, connect YouTube and schedule your first test stream on MyRaces.Live.
+
 .. _getting_started:
 
 ==================================================================

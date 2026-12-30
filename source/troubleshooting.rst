@@ -1,3 +1,6 @@
+.. meta::
+   :description: Fix common MyRaces.Live issues: can't stream, missing race events, wrong overlay time or a disconnected YouTube channel.
+
 :orphan:
 
 .. TODO: fill in the empty sections, then add this page to index.rst.

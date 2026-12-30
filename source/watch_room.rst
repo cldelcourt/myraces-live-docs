@@ -1,3 +1,6 @@
+.. meta::
+   :description: Build a display that shows several live streams and live timing on one screen, ready for a TV or a public link.
+
 .. _watch_room:
 
 ========================================================================

@@ -1,3 +1,6 @@
+.. meta::
+   :description: Compare the Basic, Premium and Pro plans, and upgrade, downgrade or cancel your subscription.
+
 .. _subscriptions:
 
 ========================================================================

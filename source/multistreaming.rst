@@ -1,3 +1,6 @@
+.. meta::
+   :description: Stream to your own YouTube channel, Twitch, Facebook or Instagram from MyRaces.Live.
+
 
 =====================================
 Configuring your Stream Destinations

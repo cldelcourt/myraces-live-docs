@@ -1,3 +1,6 @@
+.. meta::
+   :description: A complete guide to the MineA5 streaming camera's hardware, ports, LEDs and user interfaces.
+
 ==============================================
 MineA5 - Complete Hardware and Software Guide
 ==============================================

@@ -1,3 +1,6 @@
+.. meta::
+   :description: Connect your Podium account to stream live in-car telemetry to your overlay.
+
 .. _telemetry_podium:
 
 ========================================================================

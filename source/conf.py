@@ -16,7 +16,10 @@ release = '1.0'
 
 extensions = ['sphinx_sitemap', 'sphinxext.opengraph']
 sitemap_url_scheme = '{link}'
+sitemap_excludes = ['search.html', 'genindex.html', 'live_timing_table.html']
 ogp_site_url = 'https://docs.myraces.live/'
+ogp_image = '_static/mrl_logo.png'
+ogp_social_cards = {'enable': False}
 
 templates_path = ['_templates']
 exclude_patterns = []
@@ -65,8 +68,18 @@ html_context = {
 html_copy_source = True
 
 # -- Custom CSS configuration -------------------------------------------------
+from docutils import nodes
+
+
+def copy_meta_description(app, doctree):
+    for node in doctree.findall(nodes.meta):
+        if node.get('name') == 'description':
+            app.env.metadata[app.env.docname]['og:description'] = node['content']
+
+
 def setup(app):
     app.add_css_file('css/custom.css')
+    app.connect('doctree-read', copy_meta_description)
 
 
 # -- Add custom js files -------------------------------------------------

@@ -1,3 +1,6 @@
+.. meta::
+   :description: New MyRaces.Live features released in 2026: Watch Room, MineA5 portal management, Connected YouTube and Picture-in-Picture.
+
 .. _whats_new_2026:
 
 ==========================
