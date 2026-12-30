@@ -6,8 +6,8 @@
    reStructuredText <https://www.sphinx-doc.org/en/master/usage/restructuredtext/index.html>`_
    documentation for details.
 
-MyRaces.Live Documentation
-==========================
+Table of Contents
+=================
 
 .. toctree::
    :maxdepth: 2

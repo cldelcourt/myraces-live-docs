@@ -14,7 +14,9 @@ release = '1.0'
 # -- General configuration ---------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#general-configuration
 
-extensions = []
+extensions = ['sphinx_sitemap', 'sphinxext.opengraph']
+sitemap_url_scheme = '{link}'
+ogp_site_url = 'https://docs.myraces.live/'
 
 templates_path = ['_templates']
 exclude_patterns = []
@@ -24,7 +26,10 @@ exclude_patterns = []
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#options-for-html-output
 
 #html_theme = 'alabaster'
+html_title = 'MyRaces.Live Documentation Hub'
+html_baseurl = 'https://docs.myraces.live/'
 html_static_path = ['_static']
+html_extra_path = ['robots.txt']
 html_favicon = "_static/images/logos/doc_favicon.png"
 
 

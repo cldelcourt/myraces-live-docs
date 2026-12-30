@@ -113,3 +113,10 @@
 .rst-content img.podium-logo {
     margin: 24px auto 40px;
 }
+
+.wy-side-nav-search > a.back-to-site {
+    display: block;
+    margin: 8px 0;
+    font-size: 90%;
+    font-weight: normal;
+}
