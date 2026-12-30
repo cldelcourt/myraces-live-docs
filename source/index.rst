@@ -1,3 +1,6 @@
+.. meta::
+   :description: Guides for live streaming your race car with MyRaces.Live: setup, MineA5 camera, overlays, telemetry and troubleshooting.
+
 .. MyRaces.Live documentation master file, created by
    sphinx-quickstart on Thu Apr  9 10:06:34 2026.
    You can adapt this file completely to your liking, but it should at least
@@ -6,8 +9,8 @@
    reStructuredText <https://www.sphinx-doc.org/en/master/usage/restructuredtext/index.html>`_
    documentation for details.
 
-MyRaces.Live Documentation
-==========================
+Table of Contents
+=================
 
 .. toctree::
    :maxdepth: 2

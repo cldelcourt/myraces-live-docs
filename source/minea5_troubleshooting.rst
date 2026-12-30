@@ -1,3 +1,6 @@
+.. meta::
+   :description: Fix common MineA5 problems, such as the stream not starting or no audio.
+
 =============================
 MineA5 Troubleshooting Guide
 =============================

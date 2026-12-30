@@ -1,3 +1,6 @@
+.. meta::
+   :description: Show live data from your car on your stream overlay, updated in real time.
+
 .. _telemetry_overview:
 
 ========================================================================

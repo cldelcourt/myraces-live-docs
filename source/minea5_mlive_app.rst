@@ -1,3 +1,6 @@
+.. meta::
+   :description: Live stream with the MineA5 camera using the MLive phone app on Android or iPhone.
+
 .. _minea5-mlive:
 
 ========================================================================

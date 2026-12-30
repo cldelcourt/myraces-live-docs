@@ -1,3 +1,6 @@
+.. meta::
+   :description: Set up the MyRaces.Live streaming kit: SIM card, data plan, mounting, audio and remote control of the MineA5 camera.
+
 ==========================
 MyRaces.Live Streaming Kit
 ==========================

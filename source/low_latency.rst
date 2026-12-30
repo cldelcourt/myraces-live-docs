@@ -1,3 +1,6 @@
+.. meta::
+   :description: Use low-latency streaming to cut the delay between your car and your viewers (Pro plan).
+
 .. _low_latency:
 
 ========================================================================

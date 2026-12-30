@@ -1,3 +1,6 @@
+.. meta::
+   :description: Prepare for a race weekend: check track coverage, schedule your streams and pick your streaming destinations.
+
 .. _public_streaming:
 
 =====================================================================

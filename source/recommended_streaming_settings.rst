@@ -1,3 +1,6 @@
+.. meta::
+   :description: Recommended bitrate, resolution and frame rate for smooth H.264 and H.265 streams.
+
 .. _recommended_streaming_settings:
 
 =====================================================================

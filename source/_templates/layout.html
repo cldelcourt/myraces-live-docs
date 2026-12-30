@@ -1,0 +1,6 @@
+{% extends "!layout.html" %}
+{%- block sidebartitle %}
+  <a href="{{ pathto(root_doc) }}"><img src="{{ logo_url }}" class="logo" alt="{{ _('Logo') }}"/></a>
+  <a class="back-to-site" href="https://www.myraces.live/">&larr; Back to MyRaces.Live</a>
+  {%- include "searchbox.html" %}
+{%- endblock %}

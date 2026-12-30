@@ -14,7 +14,12 @@ release = '1.0'
 # -- General configuration ---------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#general-configuration
 
-extensions = []
+extensions = ['sphinx_sitemap', 'sphinxext.opengraph']
+sitemap_url_scheme = '{link}'
+sitemap_excludes = ['search.html', 'genindex.html', 'live_timing_table.html']
+ogp_site_url = 'https://docs.myraces.live/'
+ogp_image = '_static/mrl_logo.png'
+ogp_social_cards = {'enable': False}
 
 templates_path = ['_templates']
 exclude_patterns = []
@@ -24,7 +29,10 @@ exclude_patterns = []
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#options-for-html-output
 
 #html_theme = 'alabaster'
+html_title = 'MyRaces.Live Documentation Hub'
+html_baseurl = 'https://docs.myraces.live/'
 html_static_path = ['_static']
+html_extra_path = ['robots.txt']
 html_favicon = "_static/images/logos/doc_favicon.png"
 
 
@@ -60,8 +68,18 @@ html_context = {
 html_copy_source = True
 
 # -- Custom CSS configuration -------------------------------------------------
+from docutils import nodes
+
+
+def copy_meta_description(app, doctree):
+    for node in doctree.findall(nodes.meta):
+        if node.get('name') == 'description':
+            app.env.metadata[app.env.docname]['og:description'] = node['content']
+
+
 def setup(app):
     app.add_css_file('css/custom.css')
+    app.connect('doctree-read', copy_meta_description)
 
 
 # -- Add custom js files -------------------------------------------------

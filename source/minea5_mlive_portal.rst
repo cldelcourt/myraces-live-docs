@@ -1,3 +1,6 @@
+.. meta::
+   :description: Connect your MLive account to manage your MineA5 camera from the MyRaces.Live portal.
+
 .. _minea5-mlive-portal:
 
 ======================================================================

@@ -1,3 +1,6 @@
+.. meta::
+   :description: Design a custom stream overlay with your sponsors' logos and live race data.
+
 .. _overlay_designer:
 
 =============================

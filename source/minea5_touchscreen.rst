@@ -1,3 +1,6 @@
+.. meta::
+   :description: Live stream with the MineA5 camera using its touch screen.
+
 
 .. _minea5-touchscreen:
 
